@@ -3,7 +3,7 @@
 - 👨‍ Software engineer with experience in full-stack web development 
 - 🎓 Completed my BS in Computer Science at Cal State Fullerton 🐘
 - 📦 30 public repositories, ⭐ 10 stargazers 
-- 💻 Most used languages:&nbsp;Python (38%), TypeScript (29%), C# (11%), Others (22%) 
+- 💻 Most used languages:&nbsp;TypeScript (33%), Python (31%), C# (18%), Others (18%) 
 - 💡 Interests: Full-Stack Development (leaning towards backend), Game Development, Distributed Systems
 - 😊 Hobbies: Video Games, Anime, Code, Writing, Manga, Reading
 
@@ -43,17 +43,17 @@
     "stargazers": 10
   },
   "languages": {
-    "Python": {
-      "usage_percent": 38
-    },
     "TypeScript": {
-      "usage_percent": 29
+      "usage_percent": 33
+    },
+    "Python": {
+      "usage_percent": 31
     },
     "C#": {
-      "usage_percent": 11
+      "usage_percent": 18
     },
     "Others": {
-      "usage_percent": 22
+      "usage_percent": 18
     }
   },
   "hobbies": [
